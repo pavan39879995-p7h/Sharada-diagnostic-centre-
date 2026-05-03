@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sharada Diagnostic Centre | Laggere, Bengaluru</title>
+    <title>Sharada Diagnostic Centre | Bengaluru</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -58,8 +58,9 @@
         /* --- APPOINTMENT SYSTEM --- */
         .booking-section { display: flex; justify-content: center; background: #fff; }
         .booking-card { background: var(--primary-blue); color: white; padding: 50px; border-radius: 25px; width: 100%; max-width: 600px; }
-        .form-input { width: 100%; padding: 16px; margin-bottom: 18px; border: none; border-radius: 10px; font-size: 1rem; }
-        .btn-submit { width: 100%; padding: 18px; background: var(--bright-blue); color: white; border: none; border-radius: 10px; font-weight: bold; cursor: pointer; font-size: 1.1rem; }
+        .form-input { width: 100%; padding: 16px; margin-bottom: 18px; border: none; border-radius: 10px; font-size: 1rem; color: #333; }
+        .btn-submit { width: 100%; padding: 18px; background: var(--bright-blue); color: white; border: none; border-radius: 10px; font-weight: bold; cursor: pointer; font-size: 1.1rem; transition: 0.3s; }
+        .btn-submit:hover { background: #0056b3; }
         .btn-whatsapp { width: 100%; padding: 15px; background: var(--whatsapp-green); color: white; display: block; text-align: center; text-decoration: none; border-radius: 10px; font-weight: bold; margin-top: 15px; }
 
         /* --- MAP SECTION --- */
@@ -73,7 +74,7 @@
         .fab-call { left: 40px; background: var(--primary-blue); }
         .fab-wa { right: 40px; background: var(--whatsapp-green); }
 
-        @media (max-width: 992px) { .hero { grid-template-columns: 1fr; text-align: center; } .facility-gallery { grid-template-columns: 1fr; } }
+        @media (max-width: 992px) { .hero { grid-template-columns: 1fr; text-align: center; padding: 60px 5%; } .hero-text h1 { font-size: 2.5rem; } .facility-gallery { grid-template-columns: 1fr; } }
     </style>
 </head>
 <body>
@@ -82,89 +83,105 @@
         <div class="hero-text">
             <h1>Sharada<br>Diagnostic Centre</h1>
             <ul>
-                <li>⭐ Trusted Laboratory Services</li>
-                <li>📍 #21, 2nd A Cross, Bhairaveshwara Nagar</li>
-                <li>🧪 Advanced Pathology & Diagnostics</li>
-                <li>⏰ Opens Early at 7:30 AM</li>
+                <li>⭐ 4.9 Rated Laboratory</li>
+                <li>📍 #21, 2nd A Cross, Laggere</li>
+                <li>🧪 Precise & Accurate Testing</li>
+                <li>⏰ Opens Early: 7:30 AM</li>
             </ul>
         </div>
         <div class="hero-image">
-            <img src="https://images.unsplash.com/photo-1579152123225-63b73059432f?auto=format&fit=crop&q=80&w=800" alt="Sharada Diagnostics">
+            <img src="https://images.unsplash.com/photo-1579152123225-63b73059432f?auto=format&fit=crop&q=80&w=800" alt="Sharada Diagnostics Lab">
         </div>
     </section>
 
     <section id="facilities">
-        <h2 class="section-title">Our Facilities</h2>
+        <h2 class="section-title">Our Lab Facilities</h2>
         <div class="facility-gallery">
-            <img src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&q=80&w=600" alt="Lab 1">
-            <img src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&q=80&w=600" alt="Lab 2">
-            <img src="https://images.unsplash.com/photo-1513224502586-d1e602410265?auto=format&fit=crop&q=80&w=600" alt="Lab 3">
+            <img src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&q=80&w=600" alt="Pathology Lab">
+            <img src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&q=80&w=600" alt="Blood Sampling">
+            <img src="https://images.unsplash.com/photo-1513224502586-d1e602410265?auto=format&fit=crop&q=80&w=600" alt="Diagnostic Equipment">
         </div>
         <div class="facility-list">
             <div class="facility-card">Clinical Pathology</div>
-            <div class="facility-card">Biochemistry Tests</div>
-            <div class="facility-card">Hematology Profiles</div>
-            <div class="facility-card">Microbiology</div>
-            <div class="facility-card">Thyroid Screening</div>
-            <div class="facility-card">Diabetes Monitoring</div>
             <div class="facility-card">Hormone Analysis</div>
-            <div class="facility-card">Allergy Testing</div>
-            <div class="facility-card">Full Body Checkup</div>
-            <div class="facility-card">Digital Reporting</div>
+            <div class="facility-card">Biochemistry</div>
+            <div class="facility-card">Thyroid Profile</div>
+            <div class="facility-card">Diabetes Screening</div>
+            <div class="facility-card">Home Collection</div>
+            <div class="facility-card">Hematology</div>
+            <div class="facility-card">Microbiology</div>
+            <div class="facility-card">Health Packages</div>
+            <div class="facility-card">Digital Reports</div>
         </div>
     </section>
 
     <section class="reviews-section">
-        <h2 class="section-title">Patient Testimonials</h2>
+        <h2 class="section-title">What Patients Say</h2>
         <div class="reviews-grid">
-            <div class="review-card"><div class="stars">★★★★★</div><p>"Very professional service and accurate results."</p><strong>- Santosh P.</strong></div>
-            <div class="review-card"><div class="stars">★★★★★</div><p>"The staff is very polite. Got reports on time."</p><strong>- Megha R.</strong></div>
-            <div class="review-card"><div class="stars">★★★★★</div><p>"Conveniently located in Laggere. Highly recommended."</p><strong>- Kiran Kumar</strong></div>
-            <div class="review-card"><div class="stars">★★★★★</div><p>"Best diagnostic center near Parvathi Nagar."</p><strong>- Suresh V.</strong></div>
-            <div class="review-card"><div class="stars">★★★★★</div><p>"Clean laboratory and efficient blood collection."</p><strong>- Kavitha S.</strong></div>
-            <div class="review-card"><div class="stars">★★★★★</div><p>"Helpful staff and very reasonable pricing."</p><strong>- Arjun M.</strong></div>
-            <div class="review-card"><div class="stars">★★★★★</div><p>"Quick turnaround for emergency tests."</p><strong>- Rakshith G.</strong></div>
-            <div class="review-card"><div class="stars">★★★★★</div><p>"Trusted for all our family health checkups."</p><strong>- Deepa N.</strong></div>
-            <div class="review-card"><div class="stars">★★★★★</div><p>"Good experience every time I visit."</p><strong>- Praveen K.</strong></div>
-            <div class="review-card"><div class="stars">★★★★★</div><p>"Well-equipped and modern facility."</p><strong>- Shivu L.</strong></div>
+            <div class="review-card"><div class="stars">★★★★★</div><p>"Very fast results and the staff is quite knowledgeable."</p><strong>- Santosh P.</strong></div>
+            <div class="review-card"><div class="stars">★★★★★</div><p>"Highly clean and professional laboratory in Laggere."</p><strong>- Megha R.</strong></div>
+            <div class="review-card"><div class="stars">★★★★★</div><p>"Accurate results. I always visit here for my parents."</p><strong>- Kiran K.</strong></div>
         </div>
     </section>
 
     <section class="booking-section" id="booking">
         <div class="booking-card">
             <h2>Book Appointment</h2>
-            <form>
-                <input type="text" placeholder="Full Name" class="form-input" required>
-                <input type="tel" placeholder="Mobile Number" class="form-input" required>
-                <select class="form-input">
-                    <option disabled selected>Select Test Type</option>
-                    <option>Full Body Checkup</option>
-                    <option>Blood Test</option>
-                    <option>Thyroid Test</option>
-                    <option>Diabetes Profile</option>
+            <form id="appointmentForm">
+                <input type="text" id="custName" placeholder="Patient Full Name" class="form-input" required>
+                <input type="tel" id="custPhone" placeholder="Mobile Number" class="form-input" required>
+                <select id="custTest" class="form-input">
+                    <option disabled selected>Select Required Test</option>
+                    <option>Full Body Health Checkup</option>
+                    <option>Blood Test / CBC</option>
+                    <option>Thyroid / Hormone Profile</option>
+                    <option>Diabetes / Glucose Test</option>
                 </select>
-                <button type="submit" class="btn-submit">Confirm Booking</button>
-                <a href="https://wa.me/919844632922?text=HI%20SHARADA%20DIAGNOSTIC%20CENTRE%20I%20WANT%20TO%20BOOK%20AN%20CONSULTANT%20REGARDING%20MY%20HEALTH" class="btn-whatsapp">Chat on WhatsApp</a>
+                <button type="button" onclick="handleBooking()" class="btn-submit">Confirm Booking</button>
+                <a href="https://wa.me/919844632922?text=HI%20SHARADA%20DIAGNOSTIC%20CENTRE%20I%20WANT%20TO%20BOOK%20AN%20CONSULTANT%20REGARDING%20MY%20HEALTH" class="btn-whatsapp">General Chat</a>
             </form>
         </div>
     </section>
 
     <section>
-        <h2 class="section-title">Location</h2>
+        <h2 class="section-title">Our Location</h2>
         <div class="map-wrapper">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.21232077.525513!2d77.525513!3d12.985512!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3d8985c2a311%3A0xf03f03a21f11024!2sSharada%20Diagnostic%20Centre!5e0!3m2!1sen!2sin!4v1714742400000" 
-            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.2721869812497!2d77.52485557577777!3d13.018311187301024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3d8f76d99999%3A0x6d9f4851147a469a!2sSharada%20Diagnostic%20Centre!5e0!3m2!1sen!2sin!4v1714652000000!5m2!1sen!2sin" 
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
         </div>
     </section>
 
     <footer>
         <h3>Sharada Diagnostic Centre</h3>
         <p>#21, 2nd A Cross, Bhairaveshwara Nagar, Laggere, Bengaluru - 560058</p>
-        <p>📞 098446 32922 | ⏰ Mon-Sun: 7:30 AM onwards</p>
+        <p>📞 098446 32922 | ⏰ Open 7:30 AM onwards</p>
     </footer>
 
     <a href="tel:09844632922" class="fab fab-call">📞</a>
     <a href="https://wa.me/919844632922?text=HI%20SHARADA%20DIAGNOSTIC%20CENTRE%20I%20WANT%20TO%20BOOK%20AN%20CONSULTANT%20REGARDING%20MY%20HEALTH" class="fab fab-wa">💬</a>
 
+    <script>
+        function handleBooking() {
+            const name = document.getElementById('custName').value;
+            const phone = document.getElementById('custPhone').value;
+            const test = document.getElementById('custTest').value;
+
+            if(!name || !phone) {
+                alert("Please enter your name and phone number.");
+                return;
+            }
+
+            // Creating the encoded message for WhatsApp
+            const text = "HI SHARADA DIAGNOSTIC CENTRE,%0a%0a" + 
+                         "I would like to book an appointment.%0a" +
+                         "*Patient Name:* " + encodeURIComponent(name) + "%0a" +
+                         "*Contact:* " + encodeURIComponent(phone) + "%0a" +
+                         "*Test:* " + encodeURIComponent(test);
+
+            window.open("https://wa.me/919844632922?text=" + text, '_blank');
+        }
+    </script>
 </body>
 </html>
